@@ -9,6 +9,7 @@ There are two folders in this folder:
 6. Moodle Course and Cert merge.ipynb- merging the output from two SQL views, which is used for Course_development analysis.
 7. Vimeo_link_clean-up - a short script to extract Video video IDs from the URLs.
 8. sachsenDomains.ipynb - counting of enrolled users from Sachen HEIs.
+9. pseudoymiser_pipeline.ipynb - workflow for pseudonymising data.
 ## Notes
 The datasets are extracted from the learning management systems (Moodle, openHPI)
 Dependencies: pandas, numpy, matplotlib, seaborn, re, json
